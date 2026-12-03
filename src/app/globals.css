@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light;
+  --background: #f7f8fa;
+  --foreground: #172033;
+  --muted: #647086;
+  --accent: #3156d3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid #e5e8ef;
+  background: #fff;
+}
+
+.site-header-inner {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.nav-label,
+.welcome p {
+  color: var(--muted);
+}
+
+.welcome {
+  max-width: 640px;
+  padding: 5rem 0;
+}
+
+.welcome h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.welcome p {
+  line-height: 1.7;
+}
+
+.welcome .eyebrow {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
