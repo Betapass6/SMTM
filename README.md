@@ -2,7 +2,7 @@
 
 A full-stack web application starter built with Next.js App Router. The UI lives
 in `src/app` and backend endpoints can be added as Route Handlers under
-`src/app/api`.
+`src/app/api`. The database use PostgresSQL.
 
 ## Getting started
 
