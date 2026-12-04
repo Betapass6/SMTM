@@ -1,7 +1,8 @@
 # Sistem Manajemen Tugas Mahasiswa
 
-A full-stack web application starter built with Next.js App Router, Prisma, and
-PostgreSQL.
+A full-stack web application starter built with Next.js App Router. The UI lives
+in `src/app` and backend endpoints can be added as Route Handlers under
+`src/app/api`.
 
 ## Getting started
 
